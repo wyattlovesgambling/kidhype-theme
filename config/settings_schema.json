@@ -1,0 +1,13 @@
+[
+  {
+    "name": "Theme",
+    "settings": [
+      {
+        "type": "text",
+        "id": "announcement_text",
+        "label": "Announcement text",
+        "default": "Welcome to our store"
+      }
+    ]
+  }
+]

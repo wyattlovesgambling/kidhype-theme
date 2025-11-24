@@ -1,10 +1,15 @@
-<!DOCTYPE html>
-<html>
-<head>
-  <title>{{ shop.name }}</title>
-  {{ content_for_header }}
-</head>
-<body>
-  {{ content_for_layout }}
-</body>
+<!doctype html>
+<html lang="{{ shop.locale }}">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>{{ shop.name }}</title>
+    {{ content_for_header }}
+    <link rel="stylesheet" href="{{ 'theme.css' | asset_url }}">
+  </head>
+  <body>
+    {% comment %} Shopify will render the page content (templates -> sections) into content_for_layout {% endcomment %}
+    {{ content_for_layout }}
+    {{ content_for_footer }}
+  </body>
 </html>
